@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://emmanuellebignon.github.io/chromatin-modeling/sitemap.xml
+Sitemap: https://emmanuellebignon.github.io/Bignon-group/sitemap.xml
