@@ -1,111 +1,107 @@
 ---
 layout: default
 ---
-<style>
-  .page-banner {
-    margin: 0 0 2.2rem;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 12px 32px rgba(23, 43, 77, 0.14);
-  }
-  .page-banner img {
-    width: 100%;
-    height: auto;
-    display: block;
-  }
-  @media (max-width: 576px) {
-    .page-banner {
-      border-radius: 8px;
-      margin-bottom: 1.5rem;
-    }
-  }
-</style>
-<div class="post">
-  {% if page.banner %}
-    <div class="page-banner">
-      <img src="{{ page.banner | relative_url }}" alt="{{ page.banner_alt | default: site.title }}" loading="eager">
+<div class="lab-home">
+  {%- comment -%}
+    Hero band. Set `banner:` in the page front matter to a picture
+    (for example /assets/img/banner.jpg) to use it as the background.
+    Without a banner the band uses the dark geometric pattern below.
+  {%- endcomment -%}
+  <section
+    class="lab-hero{% if page.banner %} lab-hero--image{% else %} lab-hero--pattern{% endif %}"
+    {% if page.banner %}
+      style="background-image: linear-gradient(180deg, rgba(20, 38, 53, 0.55) 0%, rgba(20, 38, 53, 0.72) 100%), url('{{ page.banner | relative_url }}');"
+    {% endif %}
+  >
+    <div class="lab-hero-inner">
+      <h1 class="lab-hero-title">{{ page.heading | default: site.title }}</h1>
+      {% if page.tagline %}
+        <p class="lab-hero-tagline">{{ page.tagline }}</p>
+      {% endif %}
+      {% if page.affiliation %}
+        <p class="lab-hero-affil">{{ page.affiliation }}</p>
+      {% endif %}
     </div>
+  </section>
+
+  {% assign parts = content | split: '<!-- figures -->' %}
+
+  <div class="lab-wrap">
+    <div class="lab-intro">{{ parts[0] }}</div>
+
+    {% if page.figures %}
+      <p class="lab-figures-eyebrow">Research lines</p>
+      <section class="lab-figures" aria-label="Figures from our publications">
+        {% for figure in page.figures %}
+          <figure class="lab-figure">
+            <div class="lab-figure-media">
+              <img
+                src="{{ figure.image | relative_url }}"
+                alt="{{ figure.alt | default: figure.caption | strip_html }}"
+                loading="lazy"
+              >
+            </div>
+            <figcaption>
+              <span class="lab-figure-caption">
+                {% if figure.link %}<a href="{{ figure.link | relative_url }}">{{ figure.caption }}</a>{% else %}{{ figure.caption }}{% endif %}
+              </span>
+              {% if figure.ref %}
+                <a
+                  class="lab-figure-ref"
+                  href="https://doi.org/{{ figure.doi }}"
+                  target="_blank"
+                  rel="noopener"
+                >{{ figure.ref }}</a>
+              {% endif %}
+            </figcaption>
+          </figure>
+        {% endfor %}
+      </section>
+    {% endif %}
+
+    <div class="lab-main">{{ parts[1] }}</div>
+  </div>
+
+  {%- assign news_items = site.news | reverse -%}
+  {% if news_items.size > 0 %}
+    <section class="lab-newsband">
+      <div class="lab-wrap">
+        <h2 class="lab-band-title">News</h2>
+        <div class="lab-news-grid">
+          {% for item in news_items limit: 4 %}
+            <article class="lab-news-item">
+              <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%b %d, %Y' }}</time>
+              <div>
+                {% if item.inline %}
+                  {{ item.content | strip_html | truncate: 210 }}
+                {% else %}
+                  <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+                {% endif %}
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+        <a class="lab-band-link" href="{{ '/news/' | relative_url }}">All news &rarr;</a>
+      </div>
+    </section>
   {% endif %}
 
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if page.heading %}
-        {{ page.heading }}
-      {% elsif site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
-  <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
+  <section class="lab-contact">
+    <div class="lab-wrap lab-contact-grid">
+      <div class="lab-contact-person">
+        <h2>Emmanuelle Bignon, PhD</h2>
+        <p class="lab-role">CNRS Researcher &middot; Group leader</p>
+        <div class="lab-social contact-icons">{% social_links %}</div>
       </div>
-    {% endif %}
-
-    <div class="clearfix">{{ content }}</div>
-
-    <!-- News -->
-    {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
-      {% include news.liquid limit=true %}
-    {% endif %}
-
-    <!-- Latest posts -->
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-      </h2>
-      {% include latest_posts.liquid %}
-    {% endif %}
-
-    <!-- Selected papers -->
-    {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
-      </h2>
-      {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
+      <div class="lab-contact-details">
+        <p>
+          Laboratoire de Physique et Chimie Th&eacute;oriques (LPCT)<br>
+          Universit&eacute; de Lorraine &amp; CNRS<br>
+          Nancy, France
+        </p>
+        <p>Email: {% al_email_protect_link site.data.socials.email %}</p>
+        <p><a href="https://lpct.cnrs.fr/" target="_blank" rel="noopener">lpct.cnrs.fr</a></p>
       </div>
-    {% endif %}
-
-    {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
-      {% if site.plugins contains 'al_newsletter' %}
-        {% include plugins/al_newsletter_form_center_margin.liquid %}
-      {% else %}
-        {% include newsletter.liquid center=true %}
-      {% endif %}
-    {% endif %}
-  </article>
+    </div>
+  </section>
 </div>

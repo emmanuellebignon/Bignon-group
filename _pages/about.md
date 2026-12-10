@@ -2,25 +2,36 @@
 layout: about
 title: home
 permalink: /
-heading: "Bignon's group: modeling DNA compaction and repair"
-subtitle: >
-  <a href="https://lpct.cnrs.fr/">Laboratoire de Physique et Chimie Théoriques</a>,
-  Université de Lorraine &amp; CNRS, Nancy, France
+heading: "Bignon Group"
+tagline: "Modeling DNA compaction and repair"
+affiliation: >-
+  Laboratoire de Physique et Chimie Théoriques &middot; Université de Lorraine &amp; CNRS &middot; Nancy, France
+banner: # optional: /assets/img/banner.jpg — picture shown behind the title band
+banner_alt: "Bignon Group banner"
 
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: false # adds a vertical scroll bar if there are more than 3 news items
-  limit: 4 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: false
+figures:
+  - image: /assets/img/research/histone-unwrapping.jpg
+    alt: "Nucleosome models showing DNA unwrapping at the entry and exit sites, with the phi and theta angles marked"
+    caption: "Effect of histone post-translational modifications"
+    ref: "Karami & Bignon, Comput. Struct. Biotechnol. J. 23, 1387 (2024)"
+    doi: "10.1016/j.csbj.2024.03.025"
+  - image: /assets/img/research/sirt6-nucleosome.jpg
+    alt: "SIRT6 bound to the nucleosome"
+    caption: "Sirtuins at the nucleosome"
+    ref: "Smirnova et al., eLife 12, RP87989 (2024)"
+    doi: "10.7554/eLife.87989"
+  - image: /assets/img/research/dna-lesion-nucleosome.jpg
+    alt: "Superimposed nucleosome structures for undamaged DNA and 8oxoG:A, with a zoom on the lesion site"
+    caption: "DNA lesions and repair"
+    ref: "Vito et al., Biomolecules 16, 999 (2026)"
+    doi: "10.3390/biom16070999"
 ---
 
 We study how DNA is packaged in the cell, and what happens to that packaging when the genome must be read, copied or repaired. In a human cell, two metres of DNA fold into a nucleus a few micrometres wide. The first step is the nucleosome: 147 base pairs of DNA wrapped around a core of eight histone proteins. How tightly the DNA is wrapped decides whether a gene is accessible.
 
 Our group attacks this problem with molecular simulation. We combine classical molecular dynamics, coarse-grained models, enhanced sampling, free-energy calculations and hybrid quantum mechanics/molecular mechanics (QM/MM). These methods let us follow chromatin at atomistic resolution, and explain why a chemical modification changes the way the nucleosome moves and interacts.
+
+<!-- figures -->
 
 ## How histone modifications regulate DNA compaction
 
