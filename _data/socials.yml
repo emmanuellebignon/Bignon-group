@@ -4,10 +4,9 @@
 
 # Add these when you have the values. Lines starting with "#" are ignored.
 email: emmanuelle.bignon@cnrs.fr
-# scholar_userid: # your Google Scholar ID, the part after "user="
+scholar_userid: ql2AzlAAAAAJ # Google Scholar ID, the part after "user="
 # github_username: # your GitHub account name
-# linkedin_username: # your LinkedIn handle
+linkedin_username: emmanuelle-bignon-87b816bb # LinkedIn handle, the part after "/in/"
 # bluesky_handle: # your Bluesky handle
 
 orcid_id: 0000-0001-9475-5049
-rss_icon: false # comment this line to show the RSS icon

@@ -9,67 +9,60 @@ nav_order: 1
 
 ## Group
 
-<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4 mt-2">
-  <div class="col">
-    <div class="card h-100">
-      <img src="{{ '/assets/img/people/bignon.jpg' | relative_url }}" class="card-img-top" alt="Emmanuelle Bignon" style="object-fit: cover; height: 240px; width: 100%;">
-      <div class="card-body">
-        <h5 class="card-title mb-1">Emmanuelle Bignon</h5>
-        <p class="mb-2"><small class="text-muted">CNRS Researcher, group leader</small></p>
-        <p class="card-text"><small></small></p>
-      </div>
+<div class="people-grid">
+  <article class="person-card">
+    <img class="person-photo" src="{{ '/assets/img/people/bignon.jpg' | relative_url }}" alt="Portrait of Emmanuelle Bignon" loading="lazy">
+    <div class="person-info">
+      <h3 class="person-name">Emmanuelle Bignon</h3>
+      <p class="person-role">CNRS Researcher &middot; Group leader</p>
+      <ul class="person-links">
+        <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0000-0001-9475-5049" target="_blank" rel="noopener">0000-0001-9475-5049</a></li>
+        <li><span class="person-label">Contact:</span> <a href="mailto:emmanuelle.bignon@cnrs.fr">emmanuelle.bignon@cnrs.fr</a></li>
+        <li><a href="https://scholar.google.com/citations?user=ql2AzlAAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/emmanuelle-bignon-87b816bb" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
     </div>
-  </div>
-  <div class="col">
-    <div class="card h-100">
-      <img src="{{ '/assets/img/people/mador.jpg' | relative_url }}" class="card-img-top" alt="Samuel Mador" style="object-fit: cover; height: 240px; width: 100%;">
-      <div class="card-body">
-        <h5 class="card-title mb-1">Samuel Mador</h5>
-        <p class="mb-2"><small class="text-muted">Postdoc, ANR CHROM (2025&ndash;2027)</small></p>
-        <p class="card-text"><small>Oxidative modifications of histones - classical MD and QM/MM-MD </small></p>
-      </div>
+  </article>
+  <article class="person-card">
+    <img class="person-photo" src="{{ '/assets/img/people/mador.jpg' | relative_url }}" alt="Portrait of Samuel Mador" loading="lazy">
+    <div class="person-info">
+      <h3 class="person-name">Samuel Mador</h3>
+      <p class="person-role">Postdoc, ANR CHROM (2025&ndash;2027)</p>
+      <p class="person-topic">Oxidative modifications of histones - classical MD and QM/MM-MD</p>
     </div>
-  </div>
-  <div class="col">
-    <div class="card h-100">
-      <img src="{{ '/assets/img/people/mandal.jpg' | relative_url }}" class="card-img-top" alt="Nishita Mandal" style="object-fit: cover; height: 240px; width: 100%;">
-      <div class="card-body">
-        <h5 class="card-title mb-1">Nishita Mandal</h5>
-        <p class="mb-2"><small class="text-muted">Postdoc, ANR CHROM (2026&ndash;2028)</small></p>
-        <p class="card-text"><small>Oxidative modifications of histones - classical MD and coarse graining, MSM.</small></p>
-      </div>
+  </article>
+  <article class="person-card">
+    <img class="person-photo" src="{{ '/assets/img/people/mandal.jpg' | relative_url }}" alt="Portrait of Nishita Mandal" loading="lazy">
+    <div class="person-info">
+      <h3 class="person-name">Nishita Mandal</h3>
+      <p class="person-role">Postdoc, ANR CHROM (2026&ndash;2028)</p>
+      <p class="person-topic">Oxidative modifications of histones - classical MD and coarse graining, MSM</p>
     </div>
-  </div>
-  <div class="col">
-    <div class="card h-100">
-      <img src="{{ '/assets/img/people/qiu.jpg' | relative_url }}" class="card-img-top" alt="Yuya Qiu" style="object-fit: cover; height: 240px; width: 100%;">
-      <div class="card-body">
-        <h5 class="card-title mb-1">Yuya Qiu</h5>
-        <p class="mb-2"><small class="text-muted">PhD student, Université de Lorraine (2024&ndash;2027)</small></p>
-        <p class="card-text"><small>Regulatory effect of histone PTMs on the nucleosome dynamics - classical MD, coarse graining, MSM.</small></p>
-      </div>
+  </article>
+  <article class="person-card">
+    <img class="person-photo" src="{{ '/assets/img/people/qiu.jpg' | relative_url }}" alt="Portrait of Yuya Qiu" loading="lazy">
+    <div class="person-info">
+      <h3 class="person-name">Yuya Qiu</h3>
+      <p class="person-role">PhD student, Université de Lorraine (2024&ndash;2027)</p>
+      <p class="person-topic">Regulatory effect of histone PTMs on the nucleosome dynamics - classical MD, coarse graining, MSM</p>
     </div>
-  </div>
-  <div class="col">
-    <div class="card h-100">
-      <img src="{{ '/assets/img/people/lamenta.jpg' | relative_url }}" class="card-img-top" alt="Astrid Lamenta" style="object-fit: cover; height: 240px; width: 100%;">
-      <div class="card-body">
-        <h5 class="card-title mb-1">Astrid Lamenta</h5>
-        <p class="mb-2"><small class="text-muted">PhD student, Université de Lorraine (2026&ndash;2029), L2CM/LPCT</small></p>
-        <p class="card-text"><small>Design of light-activated DNA binders - organic synthesis, TDDFT calculations, MD simulations</small></p>
-      </div>
+  </article>
+  <article class="person-card">
+    <img class="person-photo" src="{{ '/assets/img/people/lamenta.jpg' | relative_url }}" alt="Portrait of Astrid Lamenta" loading="lazy">
+    <div class="person-info">
+      <h3 class="person-name">Astrid Lamenta</h3>
+      <p class="person-role">PhD student, Université de Lorraine (2026&ndash;2029), L2CM/LPCT</p>
+      <p class="person-topic">Design of light-activated DNA binders - organic synthesis, TDDFT calculations, MD simulations</p>
     </div>
-  </div>
-  <div class="col">
-    <div class="card h-100">
-      <img src="{{ '/assets/img/people/rainot.jpg' | relative_url }}" class="card-img-top" alt="Aurianne Rainot" style="object-fit: cover; height: 240px; width: 100%;">
-      <div class="card-body">
-        <h5 class="card-title mb-1">Aurianne Rainot</h5>
-        <p class="mb-2"><small class="text-muted">Postdoc, INSERM PCSI LIDICAN (2027&ndash;2029)</small></p>
-        <p class="card-text"><small>Design of light-activated DNA binders - QM/MM-MD and MD simulations.</small></p>
-      </div>
+  </article>
+  <article class="person-card">
+    <img class="person-photo" src="{{ '/assets/img/people/rainot.jpg' | relative_url }}" alt="Portrait of Aurianne Rainot" loading="lazy">
+    <div class="person-info">
+      <h3 class="person-name">Aurianne Rainot</h3>
+      <p class="person-role">Postdoc, INSERM PCSI LIDICAN (2027&ndash;2029)</p>
+      <p class="person-topic">Design of light-activated DNA binders - QM/MM-MD and MD simulations</p>
     </div>
-  </div>
+  </article>
 </div>
 
 ## Collaborators
