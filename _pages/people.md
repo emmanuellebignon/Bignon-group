@@ -14,6 +14,7 @@ nav_order: 1
     <img class="person-photo" src="{{ '/assets/img/people/bignon.jpg' | relative_url }}" alt="Portrait of Emmanuelle Bignon" loading="lazy">
     <div class="person-info">
       <h3 class="person-name">Emmanuelle Bignon</h3>
+      <p class="person-pronouns">She/they</p>
       <p class="person-role">CNRS Researcher &middot; Group leader</p>
       <ul class="person-links">
         <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0000-0001-9475-5049" target="_blank" rel="noopener">0000-0001-9475-5049</a></li>
