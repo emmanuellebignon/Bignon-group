@@ -2,7 +2,7 @@
 layout: about
 title: home
 permalink: /
-heading: "Bignon Group"
+heading: "Bignon Research Group"
 tagline: "Modeling DNA compaction and repair"
 affiliation: >-
   Laboratoire de Physique et Chimie Théoriques &middot; Université de Lorraine &amp; CNRS &middot; Nancy, France
