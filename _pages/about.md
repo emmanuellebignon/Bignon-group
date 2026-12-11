@@ -6,8 +6,8 @@ heading: "Bignon Group"
 tagline: "Modeling DNA compaction and repair"
 affiliation: >-
   Laboratoire de Physique et Chimie Théoriques &middot; Université de Lorraine &amp; CNRS &middot; Nancy, France
-banner: # optional: /assets/img/banner.jpg — picture shown behind the title band
-banner_alt: "Bignon Group banner"
+banner: /assets/img/banner.jpg # picture shown behind the title band
+banner_alt: "Nucleosome model: DNA wrapped around the histone octamer"
 
 figures:
   - image: /assets/img/research/histone-unwrapping.jpg
