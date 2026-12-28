@@ -67,7 +67,6 @@ nav_order: 1
       <p class="person-role">PhD student, Université de Lorraine (2026&ndash;2029), L2CM/LPCT</p>
       <p class="person-topic">Design of light-activated DNA binders - organic synthesis, TDDFT calculations, MD simulations</p>
       <ul class="person-links">
-        <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0000-0002-0186-0104" target="_blank" rel="noopener">0000-0002-0186-0104</a></li>
         <li><a href="https://www.linkedin.com/in/astrid-lamenta-658512250" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
     </div>
