@@ -44,6 +44,7 @@ nav_order: 1
       <p class="person-topic">Oxidative modifications of histones - classical MD and coarse graining, MSM</p>
       <ul class="person-links">
         <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0000-0002-9114-0281" target="_blank" rel="noopener">0000-0002-9114-0281</a></li>
+        <li><a href="https://scholar.google.com/citations?user=xmXoBA8AAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
         <li><a href="https://www.linkedin.com/in/nishita-mandal-phd-2b9b93276" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
     </div>
@@ -56,6 +57,7 @@ nav_order: 1
       <p class="person-topic">Regulatory effect of histone PTMs on the nucleosome dynamics - classical MD, coarse graining, MSM</p>
       <ul class="person-links">
         <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0009-0003-7997-3162" target="_blank" rel="noopener">0009-0003-7997-3162</a></li>
+        <li><a href="https://scholar.google.com/citations?user=ozzdPLUAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
         <li><a href="https://www.linkedin.com/in/yuya-qiu-09b298251" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
     </div>
