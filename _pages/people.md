@@ -30,6 +30,10 @@ nav_order: 1
       <h3 class="person-name">Samuel Mador</h3>
       <p class="person-role">Postdoc, ANR CHROM (2025&ndash;2027)</p>
       <p class="person-topic">Oxidative modifications of histones - classical MD and QM/MM-MD</p>
+      <ul class="person-links">
+        <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0009-0009-6814-9753" target="_blank" rel="noopener">0009-0009-6814-9753</a></li>
+        <li><a href="https://www.linkedin.com/in/samuel-mador" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
     </div>
   </article>
   <article class="person-card">
@@ -38,6 +42,10 @@ nav_order: 1
       <h3 class="person-name">Nishita Mandal</h3>
       <p class="person-role">Postdoc, ANR CHROM (2026&ndash;2028)</p>
       <p class="person-topic">Oxidative modifications of histones - classical MD and coarse graining, MSM</p>
+      <ul class="person-links">
+        <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0000-0002-9114-0281" target="_blank" rel="noopener">0000-0002-9114-0281</a></li>
+        <li><a href="https://www.linkedin.com/in/nishita-mandal-phd-2b9b93276" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
     </div>
   </article>
   <article class="person-card">
@@ -46,6 +54,10 @@ nav_order: 1
       <h3 class="person-name">Yuya Qiu</h3>
       <p class="person-role">PhD student, Université de Lorraine (2024&ndash;2027)</p>
       <p class="person-topic">Regulatory effect of histone PTMs on the nucleosome dynamics - classical MD, coarse graining, MSM</p>
+      <ul class="person-links">
+        <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0009-0003-7997-3162" target="_blank" rel="noopener">0009-0003-7997-3162</a></li>
+        <li><a href="https://www.linkedin.com/in/yuya-qiu-09b298251" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
     </div>
   </article>
   <article class="person-card">
@@ -54,6 +66,10 @@ nav_order: 1
       <h3 class="person-name">Astrid Lamenta</h3>
       <p class="person-role">PhD student, Université de Lorraine (2026&ndash;2029), L2CM/LPCT</p>
       <p class="person-topic">Design of light-activated DNA binders - organic synthesis, TDDFT calculations, MD simulations</p>
+      <ul class="person-links">
+        <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0000-0002-0186-0104" target="_blank" rel="noopener">0000-0002-0186-0104</a></li>
+        <li><a href="https://www.linkedin.com/in/astrid-lamenta-658512250" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
     </div>
   </article>
   <article class="person-card">
@@ -62,6 +78,10 @@ nav_order: 1
       <h3 class="person-name">Aurianne Rainot</h3>
       <p class="person-role">Postdoc, INSERM PCSI LIDICAN (2027&ndash;2029)</p>
       <p class="person-topic">Design of light-activated DNA binders - QM/MM-MD and MD simulations</p>
+      <ul class="person-links">
+        <li><span class="person-label">ORCID:</span> <a href="https://orcid.org/0000-0002-1860-1096" target="_blank" rel="noopener">0000-0002-1860-1096</a></li>
+        <li><a href="https://www.linkedin.com/in/aurianne-rainot-101b0617a" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
     </div>
   </article>
 </div>
