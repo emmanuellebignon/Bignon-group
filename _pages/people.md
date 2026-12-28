@@ -33,7 +33,7 @@ nav_order: 1
     </div>
   </article>
   <article class="person-card">
-    <img class="person-photo" src="{{ '/assets/img/people/mandal.jpg' | relative_url }}" alt="Portrait of Nishita Mandal" loading="lazy">
+    <img class="person-photo" src="{{ '/assets/img/people/mandal.png' | relative_url }}" alt="Portrait of Nishita Mandal" loading="lazy">
     <div class="person-info">
       <h3 class="person-name">Nishita Mandal</h3>
       <p class="person-role">Postdoc, ANR CHROM (2026&ndash;2028)</p>
@@ -49,7 +49,7 @@ nav_order: 1
     </div>
   </article>
   <article class="person-card">
-    <img class="person-photo" src="{{ '/assets/img/people/lamenta.jpg' | relative_url }}" alt="Portrait of Astrid Lamenta" loading="lazy">
+    <img class="person-photo" src="{{ '/assets/img/people/lamenta.png' | relative_url }}" alt="Portrait of Astrid Lamenta" loading="lazy">
     <div class="person-info">
       <h3 class="person-name">Astrid Lamenta</h3>
       <p class="person-role">PhD student, Université de Lorraine (2026&ndash;2029), L2CM/LPCT</p>
@@ -57,7 +57,7 @@ nav_order: 1
     </div>
   </article>
   <article class="person-card">
-    <img class="person-photo" src="{{ '/assets/img/people/rainot.jpg' | relative_url }}" alt="Portrait of Aurianne Rainot" loading="lazy">
+    <img class="person-photo" src="{{ '/assets/img/people/rainot.png' | relative_url }}" alt="Portrait of Aurianne Rainot" loading="lazy">
     <div class="person-info">
       <h3 class="person-name">Aurianne Rainot</h3>
       <p class="person-role">Postdoc, INSERM PCSI LIDICAN (2027&ndash;2029)</p>
